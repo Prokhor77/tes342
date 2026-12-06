@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Авто-ответ жалоб</string>
+    <string name="service_label">Авто-ответ жалоб</string>
+    <string name="service_description">Делает скриншоты экрана и нажимает кнопки для автоматической обработки обращений.</string>
+</resources>
